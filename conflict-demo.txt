@@ -1,1 +1,1 @@
-feature branch version
+feature and develop versions reconciled
